@@ -1,5 +1,6 @@
+#![allow(unused)]
 fn main() {
-    println!("Hello, world!");
+    const TRES: u32 = 60 * 60 * 3;
 
-    println!("ola");
+    println!("{}", TRES);
 }

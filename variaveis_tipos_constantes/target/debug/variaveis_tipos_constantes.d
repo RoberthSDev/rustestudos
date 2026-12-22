@@ -1,1 +1,0 @@
-C:\Users\Roberto\Documents\PROGRAMAÇÂO\projetos\rustestudos\variaveis_tipos_constantes\target\debug\variaveis_tipos_constantes.exe: C:\Users\Roberto\Documents\PROGRAMAÇÂO\projetos\rustestudos\variaveis_tipos_constantes\src\main.rs
