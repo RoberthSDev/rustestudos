@@ -20,4 +20,6 @@ fn main() {
     let espacos = espacos.len();
 
     println!("{}", espacos);
+
+    
 }
