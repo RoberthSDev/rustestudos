@@ -1,2 +1,3 @@
-*.d linguist-detectable=false
+* -linguist-detectable
+*.rs linguist-detectable linguist-language=Rust
 **/target/** linguist-vendored
